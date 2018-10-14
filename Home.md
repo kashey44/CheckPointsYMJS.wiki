@@ -25,7 +25,7 @@ JQueryUI
 Таблицу стилей
 <link href="./css/style.css" rel="stylesheet">
 и блок html кода
-`
+
 <div class="content">
 	<div class="map-controls">
 		<input id="pointName" type="text" name="pointName">
@@ -38,6 +38,6 @@ JQueryUI
 	<div class="pointer">+</div>
 </div>
 				
-			</div>
-`
+</div>
+
 
